@@ -1,5 +1,5 @@
-Drinking Flask Wiki
+# Drinking Flask Wiki
 
-- [Adding Compatability](adding_compatability)
+- [Adding Compatability](adding-compatability)
 - [Tags](tags)
 - [API](api)
