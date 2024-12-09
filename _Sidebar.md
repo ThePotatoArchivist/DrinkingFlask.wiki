@@ -1,4 +1,4 @@
-# Drinking Flask Wiki
+**Drinking Flask Wiki**
 
 - [Adding Compatability](adding-compatability)
 - [Tags](tags)
