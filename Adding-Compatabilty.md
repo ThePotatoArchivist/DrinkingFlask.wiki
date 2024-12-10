@@ -9,6 +9,10 @@ By default, the item will provide no remainder (Think bottle for a potion, bowl 
 
 For now, use the [Modrinth Maven](https://support.modrinth.com/en/articles/8801191-modrinth-maven). No additional dependencies are needed.
 
+<details>
+
+<summary>Example build.gradle</summary>
+
 ```groovy
 repositories {
     exclusiveContent {
@@ -28,3 +32,5 @@ dependencies {
     modImplementation "maven.modrinth:drinking-flask:${project.drinking_flask_version}"
 }
 ```
+
+</details>
