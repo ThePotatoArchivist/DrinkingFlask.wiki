@@ -4,3 +4,27 @@ By default, the item will provide no remainder (Think bottle for a potion, bowl 
 
 - [Tags](tags) - For adding simple compat
 - [API](api) - For more complex compat
+
+## Depending on Drinking Flask
+
+For now, use the [Modrinth Maven](https://support.modrinth.com/en/articles/8801191-modrinth-maven). No additional dependencies are needed.
+
+```groovy
+repositories {
+    exclusiveContent {
+        forRepository {
+            maven {
+                name = "Modrinth"
+                url = "https://api.modrinth.com/maven"
+            }
+        }
+        filter {
+            includeGroup "maven.modrinth"
+        }
+    }
+}
+
+dependencies {
+    modImplementation "maven.modrinth:drinking-flask:${project.drinking_flask_version}"
+}
+```
