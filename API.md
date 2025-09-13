@@ -1,3 +1,5 @@
+**The API has been removed in versions 3.0.0 and above in favor of tags, recipes, and/or components**
+
 All of these methods should be called on `DrinkingFlaskRegistry.INSTANCE` during initialization. The API should remain stable and backwards compatible within each major version number.
 
 - `registerRemainder(Item input, Item remainder)`  
